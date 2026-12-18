@@ -30,3 +30,7 @@ g++ -std=c++11 main.cpp -o cinematch
 ./cinematch
 ```
 Default admin account: `admin` / `admin123`
+=======
+# Movie-Recommendation-System
+A C++ Movie Recommendation System using Data Structures and Algorithms.
+
