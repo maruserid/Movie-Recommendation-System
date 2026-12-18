@@ -1,0 +1,36 @@
+1|Inception|2010|Sci-Fi|English|Christopher Nolan|4.2|250|90|A thief who steals secrets from dreams is given the chance to plant an idea instead.
+2|The Dark Knight|2008|Action|English|Christopher Nolan|4.40199|301|96|Batman faces the Joker, a criminal mastermind who wants to push Gotham into chaos.
+3|Interstellar|2014|Sci-Fi|English|Christopher Nolan|4.3|220|85|Astronauts travel through a wormhole to search for a new home for humanity.
+4|The Shawshank Redemption|1994|Drama|English|Frank Darabont|4.6|280|88|Two prisoners build a deep friendship and keep hope alive over many years.
+5|The Godfather|1972|Crime|English|Francis Ford Coppola|4.5|260|87|The aging head of a crime family hands control to his reluctant youngest son.
+6|Pulp Fiction|1994|Crime|English|Quentin Tarantino|4.3|240|80|Several criminals and their stories cross paths in Los Angeles.
+7|Forrest Gump|1994|Drama|English|Robert Zemeckis|4.1|230|78|A kind man takes part in major moments of American history without realizing it.
+8|The Matrix|1999|Sci-Fi|English|The Wachowskis|4.1|250|84|A hacker learns his world is a simulation and joins a rebellion.
+9|Toy Story|1995|Animation|English|John Lasseter|4|200|75|A cowboy doll feels threatened when a shiny new space ranger toy arrives.
+10|Spirited Away|2001|Animation|Japanese|Hayao Miyazaki|4.4|210|82|A girl must work in a spirit bathhouse to save her parents.
+11|Parasite|2019|Thriller|Korean|Bong Joon-ho|4.5|270|92|A poor family slowly works its way into the life of a rich household.
+12|Get Out|2017|Horror|English|Jordan Peele|4|190|74|A young man visits his girlfriend's family and discovers a disturbing secret.
+13|The Conjuring|2013|Horror|English|James Wan|3.6|180|70|Paranormal investigators help a family terrorized by a dark presence.
+14|Superbad|2007|Comedy|English|Greg Mottola|3.7|150|65|Two high school friends try to enjoy one last wild night before graduation.
+15|The Hangover|2009|Comedy|English|Todd Phillips|3.5|170|68|Three friends wake up after a bachelor party with no memory of what happened.
+16|La La Land|2016|Romance|English|Damien Chazelle|3.9|200|72|A jazz musician and an actress chase their dreams and fall in love.
+17|Titanic|1997|Romance|English|James Cameron|3.9|260|83|A young couple from different classes fall in love aboard a doomed ship.
+18|The Notebook|2004|Romance|English|Nick Cassavetes|3.5|160|66|A man reads a love story to an elderly woman who has lost her memory.
+19|Gladiator|2000|Action|English|Ridley Scott|4.1|220|79|A betrayed Roman general returns as a gladiator to take his revenge.
+20|Avengers: Endgame|2019|Action|English|Anthony and Joe Russo|4|290|89|The remaining heroes try to undo the damage caused by Thanos.
+21|Whiplash|2014|Drama|English|Damien Chazelle|4.3|190|73|A young drummer is pushed to his limits by a ruthless music teacher.
+22|Se7en|1995|Thriller|English|David Fincher|4.2|210|77|Two detectives hunt a serial killer who follows the seven deadly sins.
+23|Fight Club|1999|Drama|English|David Fincher|4.2|250|81|An office worker and a soap maker start an underground fight club.
+24|3 Idiots|2009|Comedy|Hindi|Rajkumar Hirani|4.3|200|91|Three engineering students challenge the pressure of marks and rote learning.
+25|Dangal|2016|Drama|Hindi|Nitesh Tiwari|4.1|170|80|A former wrestler trains his daughters to become champions.
+26|Lagaan|2001|Drama|Hindi|Ashutosh Gowariker|4.1|150|70|Villagers accept a cricket match against British officers to escape a heavy tax.
+27|PK|2014|Comedy|Hindi|Rajkumar Hirani|3.9|160|72|An alien stranded on Earth asks simple questions about religion and belief.
+28|Dilwale Dulhania Le Jayenge|1995|Romance|Hindi|Aditya Chopra|4|180|85|Two young people fall in love during a trip across Europe.
+29|Andhadhun|2018|Thriller|Hindi|Sriram Raghavan|4.2|140|76|A pianist pretending to be blind ends up witnessing a murder.
+30|Khuda Kay Liye|2007|Drama|Urdu|Shoaib Mansoor|4.2|90|86|Two brothers take very different paths as extremism and misunderstanding enter their lives.
+31|Bol|2011|Drama|Urdu|Shoaib Mansoor|4.1|80|74|A woman speaks out against the harsh decisions of her strict father.
+32|Waar|2013|Action|Urdu|Bilal Lashari|3.4|70|71|Pakistani security forces race to stop a major terrorist plot.
+33|Joyland|2022|Drama|Urdu|Saim Sadiq|4|75|77|A young man from a traditional Lahore family secretly joins a theatre troupe.
+34|The Legend of Maula Jatt|2022|Action|Punjabi|Bilal Lashari|3.8|85|88|A feared warrior and a brutal clan chief clash in an epic Punjabi revenge story.
+35|Shutter Island|2010|Thriller|English|Martin Scorsese|4|180|75|A US marshal investigates a disappearance from an island hospital for the criminally insane.
+36|A Quiet Place|2018|Horror|English|John Krasinski|3.7|120|70|A family must live in silence to avoid creatures that hunt by sound.

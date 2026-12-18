@@ -1,0 +1,2 @@
+admin|admin123|System Administrator|admin@cinematch.com|1||Any
+mar|mar123|Abdul Rehman|maruserid@gmail.com|0|Thriller,Drama,Crime|English
